@@ -1,6 +1,6 @@
 Welcome to the wiki home page for SharPersist! For detailed information on each technique, you can navigate to the appropriate technique on the right-hand side. This will include usage information and detailed information on how each persistence technique works.
 
-# TABLE OF TECHNIQUES
+# Table of Techniques
 
 Technique | Description | Technique Switch Name (-t) | Admin Privileges Required? | Touches Registry? | Adds/Modifies/Removes Files on Disk?
 --- | --- | --- | --- | --- | ---
@@ -12,8 +12,8 @@ Tortoise SVN Hook Script | Tortoise SVN hook script to execute command when user
 New Service | New service that runs specified application | service | Yes | Yes | No
 Scheduled Task Backdoor | Adds additional action to an existing scheduled task | schtaskbackdoor | Yes | No | Yes
 
-# EXAMPLES
-## ADDING PERSISTENCE TRIGGERS (ADD)
+# Examples
+## Adding Persistence Triggers (Add)
 
 **KeePass**
 
@@ -57,7 +57,7 @@ Scheduled Task Backdoor | Adds additional action to an existing scheduled task |
 `SharPersist -t schtask -c "C:\Windows\System32\cmd.exe" -a "/c calc.exe" -n "Some Task -m add -o hourly`
 
 
-## REMOVING PERSISTENCE TRIGGERS (REMOVE)
+## Removing Persistence Triggers (Remove)
 
 **KeePass**
 
@@ -98,7 +98,7 @@ Scheduled Task Backdoor | Adds additional action to an existing scheduled task |
 
 `SharPersist -t schtask -n "Some Task" -m remove`
 
-## PERFORM DRY RUN OF PERSISTENCE TRIGGER (CHECK)
+## Perform Dry Run of Persistence Trigger (Check)
 
 **KeePass**
 
@@ -142,7 +142,7 @@ Scheduled Task Backdoor | Adds additional action to an existing scheduled task |
 `SharPersist -t schtask -c "C:\Windows\System32\cmd.exe" -a "/c calc.exe" -n "Some Task" -m check -o hourly`
 
 
-## LIST PERSISTENCE TRIGGER ENTRIES (LIST)
+## List Persistence Trigger Entries (List)
 
 **Registry**
 
