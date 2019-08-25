@@ -77,7 +77,7 @@ userinit | HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon | Userinit
 
 `SharPersist -t reg -c "C:\Windows\System32\cmd.exe" -a "/c calc.exe" -k "hkcurun" -v "Test Stuff" -m check`
 
-## List Registry Values Give in Persistence Location
+## List Registry Values Given in Persistence Location
 
 `SharPersist -t reg -k "hkcurun" -m list`
 
