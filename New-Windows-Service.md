@@ -18,7 +18,7 @@ Admin privileges
 * Needs to be ran as admin user in high integrity process (safe check for this)
 
 ## Removing New Service Persistence
-* Service is deleted by removing its associated registry key in "HKLM\SYSTEM\CurrentControlSet\Service".
+* Service is deleted via the Service Control Manager (SCM).
 * Needs to be ran as admin user in high integrity process (safe check for this)
 
 # Usage/Examples
